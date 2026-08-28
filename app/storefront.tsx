@@ -38,10 +38,10 @@ export default function Storefront(){
  const whatsapp=(message:string)=>window.open(`https://wa.me/?text=${encodeURIComponent(message)}`,"_blank","noopener,noreferrer");
  const subtotal=cart.reduce((s,id)=>s+(products.find(p=>p.id===id)?.price||0),0);
  const hero=[
-  {img:"hero-sofa.jpg",eyebrow:"Coleção Torugo 2026",title:"Sua casa merece mais conforto, beleza e personalidade.",text:"Móveis escolhidos para transformar ambientes e fazer parte dos seus melhores momentos."},
-  {img:"hero-dining.jpg",eyebrow:"Sala de jantar",title:"Encontros especiais começam em ambientes bem escolhidos.",text:"Mesas, cadeiras e composições que acolhem todos os momentos à mesa."},
+  {img:"hero-store.jpg",eyebrow:"Experiência Torugo",title:"Ambientes completos para uma casa verdadeiramente única.",text:"Visite nossas lojas e encontre tudo para criar espaços com a sua personalidade."},
   {img:"hero-panel.jpg",eyebrow:"Sala completa",title:"Design que organiza, valoriza e transforma o ambiente.",text:"Painéis e móveis pensados para unir beleza, proporção e funcionalidade."},
-  {img:"hero-store.jpg",eyebrow:"Experiência Torugo",title:"Ambientes completos para uma casa verdadeiramente única.",text:"Visite nossas lojas e encontre tudo para criar espaços com a sua personalidade."}
+  {img:"hero-dining.jpg",eyebrow:"Sala de jantar",title:"Encontros especiais começam em ambientes bem escolhidos.",text:"Mesas, cadeiras e composições que acolhem todos os momentos à mesa."},
+  {img:"hero-sofa.jpg",eyebrow:"Coleção Torugo 2026",title:"Sua casa merece mais conforto, beleza e personalidade.",text:"Móveis escolhidos para transformar ambientes e fazer parte dos seus melhores momentos."}
  ];
  return <div className="site-shell">
   <div className="ticker"><div>MAIS DE 35 MIL CLIENTES SATISFEITOS <i/> CINCO LOJAS NO RIO DE JANEIRO <i/> PARCELE SUAS COMPRAS <i/> ATENDIMENTO PERSONALIZADO <i/> CONFORTO E DESIGN PARA TRANSFORMAR SUA CASA <i/> MAIS DE 35 MIL CLIENTES SATISFEITOS <i/> CINCO LOJAS NO RIO DE JANEIRO</div></div>
